@@ -102,7 +102,7 @@
   }
 
   window.Herhaling = {
-    laad, antwoord, teHerhalen, nieuw, sessieKlaar, reeks, exporteer, importeer, wis, vandaag,
+    laad, plusDagen, antwoord, teHerhalen, nieuw, sessieKlaar, reeks, exporteer, importeer, wis, vandaag,
     get staat() { return staat; },
     INTERVAL,
   };
